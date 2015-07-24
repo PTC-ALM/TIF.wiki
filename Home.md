@@ -1,5 +1,5 @@
 # Welcome to the TIF wiki!
-
+For a quick overview see 
 ## What is TIF?
 Template Interchange Format (TIF) is an XML format for the definition, exchange and comparison of administrative artifacts defined in PTC Integrity. Administrative artifacts include 
 *	Item types with their respective workflows, etc.
