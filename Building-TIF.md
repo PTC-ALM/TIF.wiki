@@ -1,3 +1,4 @@
+## Building
 TIF is built in [Netbeans](https://netbeans.org/) 8.02.
 
 After cloning the repository you should be able to open the TIF project in Netbeans. 
