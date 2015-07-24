@@ -1,6 +1,6 @@
 The two components of "TIF" are:
-1. The specification if TIF. This defines the XML used to represent ILM templates.
-2. The "workbench" that supports and manipulates files in the TIF format.
+1 The specification if TIF. This defines the XML used to represent ILM templates.
+2 The "workbench" that supports and manipulates files in the TIF format.
 
 TIF itself is defined by `schema/TIF.xsd`.
 
