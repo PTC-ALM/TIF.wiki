@@ -7,3 +7,5 @@ TIF itself is defined by `schema/TIF.xsd`.
 
 The majority of this repository is a Java application, the workbench, that allows you to extract, manipulate and 
 deploy TIF files.
+
+[[TIF Use Cases]]
