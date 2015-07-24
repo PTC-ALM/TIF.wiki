@@ -1,11 +1,13 @@
-TIF is built in [Netbeans](https://netbeans.org/) 8.02.
+## Directories
 
-The TIF workbench obviously manipulates XML files that conform to the TIF schema. The code uses JAXB to 
-create a set of Java wrapping classes from the TIF.xsd to enable marshalling and unmarshalling of
-XML to and from the object model.
+| Directory   | Contents                                                    |
+|-------------|-------------------------------------------------------------| 
+| src         | Java source code                                            |
+| jaxb-gen    | Java code generated from the schema XSD                     |
+| documents   | Documentation                                               |
+| lib         | Java libraries                                              |
+| transforms  | XSLT files to transform the TIF XML                         |
+| resources   | zipped TIF environment used when creating a new environment |
+| samples     | Example TIF environments. e.g. document domain              |
+| schema      | Contains the XML schema file.                               |
 
-The ant script `projectBuilder.xml` is use to generate the wrapping classes. A convenience batch script `gen-src.bat' makes this a bit easier.
-
-`ant -f projectBuilder.xml generate-sources`
-
-[[Building TIF]]
