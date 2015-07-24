@@ -5,7 +5,8 @@ More detail in [[TIF Use Cases]]
 
 To set up a development environment and build TIF see 
 * [[TIF Development Environment]]
-* [[TIF Dependencies]]
 * [[Building TIF]]
+* [[TIF Dependencies]]
+
 
 
